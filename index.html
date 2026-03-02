@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- FILL IN: Replace "Your Name" with your name -->
+  <title>Joseph Heaney — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER — Persistent across all sections
+  ============================================================ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- FILL IN: Replace "Your Name" with your name or brand -->
+      <a href="#" class="site-logo" data-section="home">Joseph Heaney</a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#" class="nav-link" data-section="work">Work</a></li>
+          <li><a href="#" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#" class="nav-link" data-section="education">Education</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger button — visible only on mobile -->
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN — All four sections live here
+  ============================================================ -->
+  <main class="site-main">
+
+    <!-- =================== SECTION 1: HOME =================== -->
+    <section id="section-home" class="section section--hero active" aria-label="Home">
+      <!-- background.jpg: drop your image file in the same folder as index.html -->
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <!-- FILL IN: Your full name -->
+        <h1 class="hero-name">Joseph Heaney</h1>
+        <!-- FILL IN: Your professional title or tagline -->
+        <p class="hero-title">Software Engineer, Data Engineer, &amp; Designer</p>
+        <!-- FILL IN: 2-3 sentence personal summary -->
+        <p class="hero-bio">
+          Data Engineer and Software Engineer with 3+ years of experience designing and maintaining data
+pipelines, ETL workflows, and analytics solutions using Python and SQL. Experienced in database
+management, project management, data analysis, reporting automation, and business intelligence.
+
+        </p>
+      </div>
+    </section>
+
+    <!-- =================== SECTION 2: WORK HISTORY =================== -->
+    <section id="section-work" class="section section--work" aria-label="Work History">
+      <div class="container">
+        <h2 class="section-heading">Work History</h2>
+
+        <div class="work-grid">
+
+          <!-- ====================================================
+               JOB CARD — Copy this entire block to add more jobs
+          ==================================================== -->
+          <article class="work-card">
+            <div class="work-card__header">
+              <!-- FILL IN: Replace src with your image path, e.g. images/company1.png -->
+              <!-- FILL IN: Replace alt with the company name -->
+              <img
+                src="images/Eastman.jpg"
+                alt="Company Name logo"
+                class="work-card__logo"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <div class="work-card__meta">
+                <!-- FILL IN: Company name -->
+                <h3 class="work-card__company">Eastman Footwear Group</h3>
+                <!-- FILL IN: Your job title -->
+                <p class="work-card__role">Data Engineer</p>
+                <!-- FILL IN: Start date – End date (or "Present") -->
+                <p class="work-card__dates">May 2024 – Present</p>
+              </div>
+            </div>
+            <ul class="work-card__bullets">
+              <!-- FILL IN: Each <li> is one bullet point — add or remove as needed -->
+              <li>Automated ETL and reporting pipelines using Python, SQL and Power Automate to
+transform, validate, and deliver business-critical data, reducing manual reporting time by
+~30% and improving data accuracy across 9+ departments.</li>
+              <li>Designed and implemented an internal workflow and task management application, supporting
+role-based access and operational reporting. This is used by 6 managers, improving weekly task
+visibility and accountability across teams</li>
+              <li>Partnered with cross-functional stakeholders to gather requirements, design data solutions, and
+automate business processes and reduce operational bottlenecks.</li>
+              <li>Developed and deployed 6+ Power BI business intelligence dashboards, integrating SQL
+databases and Excel data sources to visualize KPIs and trends.</li>
+            </ul>
+          </article>
+          <!-- ====================================================
+               END JOB CARD — Paste another copy below this line
+          ==================================================== -->
+          <!-- ====================================================
+               JOB CARD — Copy this entire block to add more jobs
+          ==================================================== -->
+          <article class="work-card">
+            <div class="work-card__header">
+              <!-- FILL IN: Replace src with your image path, e.g. images/company1.png -->
+              <!-- FILL IN: Replace alt with the company name -->
+              <img
+                src="images/SandDkids.jpg"
+                alt="Company Name logo"
+                class="work-card__logo"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <div class="work-card__meta">
+                <!-- FILL IN: Company name -->
+                <h3 class="work-card__company">S&D Kids</h3>
+                <!-- FILL IN: Your job title -->
+                <p class="work-card__role">Data Engineer</p>
+                <!-- FILL IN: Start date – End date (or "Present") -->
+                <p class="work-card__dates">Jun 2022 – Apr 2024</p>
+              </div>
+            </div>
+            <ul class="work-card__bullets">
+              <!-- FILL IN: Each <li> is one bullet point — add or remove as needed -->
+              <li>Collaborated with stakeholders to improve data quality and data accuracy through SQL queries
+and standardized reporting.</li>
+              <li>Built dynamic Excel dashboards with pivot tables and charts to track key business metrics for
+department heads, enabling faster decision-making.</li>
+              <li>Assisted with unloading, inspecting, and organizing deliveries, maintaining organized staging
+areas for efficient processing.</li>
+            </ul>
+          </article>
+          <!-- ====================================================
+               END JOB CARD — Paste another copy below this line
+          ==================================================== -->
+          
+
+        </div><!-- /.work-grid -->
+      </div><!-- /.container -->
+    </section>
+
+    <!-- =================== SECTION 3: PROJECTS =================== -->
+    <section id="section-projects" class="section section--projects" aria-label="Projects">
+      <div class="container">
+        <h2 class="section-heading">Projects</h2>
+
+        <div class="carousel-wrapper">
+          <!-- Left arrow -->
+          <button class="carousel-arrow carousel-arrow--prev" aria-label="Previous project">
+            &#8592;
+          </button>
+
+          <!-- Carousel track — JS slides this horizontally -->
+          <div class="carousel-track" id="carouselTrack">
+
+            <!-- ====================================================
+                 PROJECT CARD — Copy this block to add more projects
+                 The carousel detects new cards automatically.
+            ==================================================== -->
+            <div class="project-card" role="group" aria-label="Project 1">
+              <!-- FILL IN: Replace src with your screenshot path, or remove the <img> entirely -->
+              <img
+                src="images/portfolio.png"
+                alt="Project Name screenshot"
+                class="project-card__image"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <div class="project-card__body">
+                <!-- FILL IN: Project name -->
+                <h3 class="project-card__name">Portfolio Website</h3>
+                <!-- FILL IN: 2-3 sentence description -->
+                <p class="project-card__description">
+                  Created my own personal portfolio website using HTML, CSS and JavaScript. Created a website using Netlify
+                </p>
+                <!-- FILL IN: Add or remove <span> tags for each technology -->
+                <div class="project-card__tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">GitHub</span>
+                </div>
+              </div>
+            </div>
+            <!-- ====================================================
+                 END PROJECT CARD — Paste another copy below this line
+            ==================================================== -->
+            <!-- ====================================================
+                 PROJECT CARD — Copy this block to add more projects
+                 The carousel detects new cards automatically.
+            ==================================================== -->
+            <div class="project-card" role="group" aria-label="Project 2">
+              <!-- FILL IN: Replace src with your screenshot path, or remove the <img> entirely -->
+              <img
+                src="images/movies.webp"
+                alt="Project Name screenshot"
+                class="project-card__image"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <div class="project-card__body">
+                <!-- FILL IN: Project name -->
+                <h3 class="project-card__name">Movie Cards</h3>
+                <!-- FILL IN: 2-3 sentence description -->
+                <p class="project-card__description">
+                  Created React project using API to pull movie card images and dates and displayed them in a clean layout.
+                </p>
+                <!-- FILL IN: Add or remove <span> tags for each technology -->
+                <div class="project-card__tags">
+                  <span class="tag">React</span>
+                  <span class="tag">REST API</span>
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+              </div>
+            </div>
+            <!-- ====================================================
+                 END PROJECT CARD — Paste another copy below this line
+            ==================================================== -->
+            <!-- ====================================================
+                 PROJECT CARD — Copy this block to add more projects
+                 The carousel detects new cards automatically.
+            ==================================================== -->
+            <div class="project-card" role="group" aria-label="Project 3">
+              <!-- FILL IN: Replace src with your screenshot path, or remove the <img> entirely -->
+              <img
+                src="images/tasks.jpg"
+                alt="Project Name screenshot"
+                class="project-card__image"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <div class="project-card__body">
+                <!-- FILL IN: Project name -->
+                <h3 class="project-card__name">Task Management System</h3>
+                <!-- FILL IN: 2-3 sentence description -->
+                <p class="project-card__description">
+                  Built a role-based task tracking system to support weekly manager reporting and improve task ownership.
+                  <br>
+                  Included passwords for indvidual user screens and user/admin logins.
+                </p>
+                <!-- FILL IN: Add or remove <span> tags for each technology -->
+                <div class="project-card__tags">
+                  <span class="tag">Excel VBA</span>
+                  <span class="tag">SQL</span>
+                </div>
+              </div>
+            </div>
+            <!-- ====================================================
+                 END PROJECT CARD — Paste another copy below this line
+            ==================================================== -->
+            <!-- ====================================================
+                 PROJECT CARD — Copy this block to add more projects
+                 The carousel detects new cards automatically.
+            ==================================================== -->
+            <div class="project-card" role="group" aria-label="Project 4">
+              <!-- FILL IN: Replace src with your screenshot path, or remove the <img> entirely -->
+              <img
+                src="images/datawhse.jpg"
+                alt="Project Name screenshot"
+                class="project-card__image"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <div class="project-card__body">
+                <!-- FILL IN: Project name -->
+                <h3 class="project-card__name">SharePoint Data Warehouse</h3>
+                <!-- FILL IN: 2-3 sentence description -->
+                <p class="project-card__description">
+                  Developed a Data Warehouse in SharePoint by exporting SQL through Power Automate into the Data Warehouse.
+                </p>
+                <!-- FILL IN: Add or remove <span> tags for each technology -->
+                <div class="project-card__tags">
+                  <span class="tag">SQL</span>
+                  <span class="tag">Power Automate</span>
+                  <span class="tag">SharePoint</span>
+                </div>
+              </div>
+            </div>
+            <!-- ====================================================
+                 END PROJECT CARD — Paste another copy below this line
+            ==================================================== -->
+
+          </div><!-- /#carouselTrack -->
+
+          <!-- Right arrow -->
+          <button class="carousel-arrow carousel-arrow--next" aria-label="Next project">
+            &#8594;
+          </button>
+        </div><!-- /.carousel-wrapper -->
+
+        <!-- Dot indicators — generated automatically by JS, no edits needed -->
+        <div class="carousel-dots" id="carouselDots" aria-hidden="true"></div>
+
+      </div><!-- /.container -->
+    </section>
+
+    <!-- =================== SECTION 4: EDUCATION =================== -->
+    <section id="section-education" class="section section--education" aria-label="Education">
+      <div class="container">
+        <h2 class="section-heading">Education</h2>
+
+        <div class="education-grid">
+
+          <!-- ---- EDUCATION CARD 1 ---- -->
+          <article class="education-card">
+            <div class="education-card__header">
+              <!-- FILL IN: Replace src with your school logo, e.g. images/nyit.png -->
+              <img
+                src="images/nyit.jpg"
+                alt="New York Institute of Technology logo"
+                class="education-card__logo"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <div class="education-card__meta">
+                <!-- FILL IN: Institution name -->
+                <h3 class="education-card__institution">New York Institute of Technology</h3>
+                <!-- FILL IN: Degree type -->
+                <p class="education-card__degree">Bachelor's of Science</p>
+                <!-- FILL IN: Field of study -->
+                <p class="education-card__field">Electrical & Computer Engineering</p>
+                <!-- FILL IN: Dates attended -->
+                <p class="education-card__dates">2019 – 2023</p>
+              </div>
+            </div>
+            <!-- FILL IN: Optional notes. Delete this <p> if not needed. -->
+            <p class="education-card__notes">
+              Deans List: 2021
+            </p>
+          </article>
+
+          <!-- ---- EDUCATION CARD 2 ---- -->
+          <article class="education-card">
+            <div class="education-card__header">
+              <!-- FILL IN: Replace src with your school logo, e.g. images/nyit.png -->
+              <img
+                src="images/nyit.jpg"
+                alt="New York Institute of Technology logo"
+                class="education-card__logo"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <div class="education-card__meta">
+                <!-- FILL IN: Institution name -->
+                <h3 class="education-card__institution">New York Institute of Technology</h3>
+                <!-- FILL IN: Degree or certificate type -->
+                <p class="education-card__degree">Master's of Science</p>
+                <!-- FILL IN: Field or program name -->
+                <p class="education-card__field">Computer Science</p>
+                <!-- FILL IN: Year or date range -->
+                <p class="education-card__dates">2023 – 2024</p>
+              </div>
+            </div>
+            <!-- FILL IN: Optional notes. Delete this <p> if not needed. -->
+            <p class="education-card__notes">
+              Graduated Cum Laude.
+            </p>
+          </article>
+
+        </div><!-- /.education-grid -->
+      </div><!-- /.container -->
+    </section>
+
+  </main><!-- /.site-main -->
+
+  <!-- ============================================================
+       FOOTER — Persistent across all sections
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <h2 class="footer-heading">Get in Touch</h2>
+      <ul class="footer-contacts">
+        <!-- FILL IN: Replace href and display text with your real contact info -->
+        <li>
+          <span class="footer-label">Email</span>
+          <a href="mailto:joseph.e.heaney@gmail.com">joseph.e.heaney@gmail.com</a>
+        </li>
+        <li>
+          <span class="footer-label">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/joseph-e-heaney/" target="_blank" rel="noopener noreferrer">
+            linkedin.com/in/joseph-e-heaney/
+          </a>
+        </li>
+        <li>
+          <span class="footer-label">GitHub</span>
+          <a href="https://github.com/JoeHeaney" target="_blank" rel="noopener noreferrer">
+            github.com/JoeHeaney
+          </a>
+        </li>
+        <li>
+          <span class="footer-label">Phone</span>
+          <!-- FILL IN: Replace href and display text with your phone number -->
+          <a href="tel:+19172888882">+1 (917) 288-8882</a>
+        </li>
+      </ul>
+      <!-- FILL IN: Replace "Your Name" with your name -->
+      <p class="footer-copy">&copy; 2026 Joseph Heaney. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
